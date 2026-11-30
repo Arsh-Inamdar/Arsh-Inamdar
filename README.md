@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Github Banner.png" alt="Arsh Inamdar — Frontend Developer and Applied AI" width="100%">
+</p>
+
 # Hi, I'm Arsh Inamdar 👋
 
 ### Electronics & Computer Engineering Student | Developer | Technology Enthusiast
