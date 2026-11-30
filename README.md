@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Github Banner.png" alt="Arsh Inamdar — Frontend Developer and Applied AI" width="100%">
+  <img src="assets/Github%20Banner.png" alt="Arsh Inamdar GitHub banner" width="100%">
 </p>
 
 # Hi, I'm Arsh Inamdar 👋
